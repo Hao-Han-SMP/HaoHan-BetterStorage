@@ -2,7 +2,7 @@ name: HaoHanBackpack
 version: '${project.version}'
 main: vn.haohan.backpack.HaoHanBackpackPlugin
 description: Custom persistent backpack GUI for HaoHan SMP
-api-version: '1.21'
+api-version: '26.3'
 author: HaoHan
 dependencies:
   server:
